@@ -1,0 +1,1582 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahabat Akhlak - Menghindari Perilaku Tercela (Kelas 4 MI)</title>
+  <style>
+    :root {
+      --green-dark: #1b6b43;
+      --green-main: #2e9e66;
+      --green-light: #e6f7ee;
+      --green-soft: #c5ebd7;
+      --yellow-main: #f4b400;
+      --yellow-light: #fff9e6;
+      --yellow-soft: #fde699;
+      --text-dark: #1f3328;
+      --text-muted: #4d6658;
+      --white: #ffffff;
+      --red-soft: #ffe8e8;
+      --red-main: #d94848;
+      --blue-soft: #e8f3ff;
+      --blue-main: #2b7de9;
+      --shadow: 0 8px 20px rgba(27, 107, 67, 0.12);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', 'Nunito', 'Comic Sans MS', Tahoma, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, var(--green-light) 0%, var(--yellow-light) 100%);
+      color: var(--text-dark);
+      min-height: 100vh;
+      line-height: 1.6;
+      padding-bottom: 40px;
+    }
+
+    /* Header Navigasi Atas */
+    header {
+      background: var(--white);
+      border-bottom: 4px solid var(--green-soft);
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--green-dark);
+      cursor: pointer;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-btn {
+      background: var(--green-light);
+      color: var(--green-dark);
+      border: 2px solid transparent;
+      padding: 8px 14px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover,
+    .nav-btn.active {
+      background: var(--green-main);
+      color: var(--white);
+      transform: translateY(-1px);
+    }
+
+    /* Kontainer Utama */
+    main {
+      max-width: 960px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    .screen {
+      display: none;
+      animation: fadeIn 0.35s ease;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Kartu Umum */
+    .card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      border: 3px solid var(--green-soft);
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      color: var(--green-dark);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(1.4rem, 3vw, 1.85rem);
+      color: var(--green-dark);
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      color: var(--green-dark);
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 1.08rem;
+      margin-bottom: 12px;
+    }
+
+    /* Tombol Besar Ramah Anak */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 28px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 5px 0 rgba(0, 0, 0, 0.15);
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-primary {
+      background: var(--green-main);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background: var(--green-dark);
+    }
+
+    .btn-yellow {
+      background: var(--yellow-main);
+      color: var(--text-dark);
+    }
+
+    .btn-yellow:hover {
+      background: #e0a600;
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--green-dark);
+      border: 3px solid var(--green-main);
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background: var(--green-light);
+    }
+
+    /* Halaman Beranda */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (max-width: 720px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--yellow-soft);
+      color: var(--text-dark);
+      font-weight: 800;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .mascot-box {
+      background: linear-gradient(180deg, var(--yellow-light), var(--green-light));
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      text-align: center;
+      border: 3px dashed var(--yellow-main);
+    }
+
+    .speech-bubble {
+      background: var(--white);
+      border: 2px solid var(--green-main);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--green-dark);
+      margin-top: 12px;
+      position: relative;
+    }
+
+    .goal-box {
+      background: var(--yellow-light);
+      border-left: 6px solid var(--yellow-main);
+      padding: 16px 20px;
+      border-radius: var(--radius-sm);
+      margin: 18px 0;
+      text-align: left;
+    }
+
+    .goal-box ul {
+      padding-left: 22px;
+      margin-top: 6px;
+    }
+
+    .goal-box li {
+      margin-bottom: 6px;
+      font-size: 1.02rem;
+    }
+
+    /* Tab & Menu Materi */
+    .topic-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .topic-tabs {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .topic-tab {
+      background: var(--white);
+      border: 3px solid var(--green-soft);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.2s;
+    }
+
+    .topic-tab.active {
+      background: var(--yellow-main);
+      border-color: var(--green-dark);
+      color: var(--text-dark);
+      transform: scale(1.02);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin: 18px 0;
+    }
+
+    .info-item {
+      background: var(--green-light);
+      padding: 18px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--green-soft);
+    }
+
+    .info-item.warn {
+      background: var(--red-soft);
+      border-color: #f7c5c5;
+    }
+
+    .info-item.good {
+      background: var(--yellow-light);
+      border-color: var(--yellow-soft);
+    }
+
+    .info-item ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .info-item li {
+      margin-bottom: 6px;
+    }
+
+    .dalil-box {
+      background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+      color: var(--white);
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      margin-top: 18px;
+    }
+
+    .dalil-box .arabic {
+      font-size: 1.35rem;
+      font-weight: 700;
+      text-align: right;
+      margin-bottom: 8px;
+      color: var(--yellow-soft);
+    }
+
+    /* Cerita Bergambar */
+    .story-panel {
+      background: var(--yellow-light);
+      border: 3px solid var(--yellow-main);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      margin-bottom: 20px;
+    }
+
+    .story-illustration {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: center;
+      margin-bottom: 16px;
+      border: 2px solid var(--green-soft);
+    }
+
+    .reflection-box {
+      background: var(--white);
+      border: 2px dashed var(--green-main);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-top: 14px;
+    }
+
+    .reflection-box textarea {
+      width: 100%;
+      min-height: 75px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--green-soft);
+      font-size: 1rem;
+      resize: vertical;
+    }
+
+    .reflection-feedback {
+      margin-top: 10px;
+      padding: 12px;
+      background: var(--green-light);
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      color: var(--green-dark);
+      display: none;
+    }
+
+    /* Aktivitas 1: Tercela atau Terpuji */
+    .classify-card {
+      background: var(--yellow-light);
+      border: 3px solid var(--yellow-main);
+      border-radius: var(--radius-lg);
+      padding: 28px 20px;
+      text-align: center;
+      margin: 18px 0;
+    }
+
+    .classify-emoji {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+
+    .classify-text {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 22px;
+    }
+
+    .classify-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .btn-terpuji {
+      background: var(--green-main);
+      color: var(--white);
+      min-width: 210px;
+    }
+
+    .btn-tercela {
+      background: var(--red-main);
+      color: var(--white);
+      min-width: 210px;
+    }
+
+    .feedback-banner {
+      margin-top: 18px;
+      padding: 16px;
+      border-radius: var(--radius-md);
+      font-size: 1.08rem;
+      font-weight: 700;
+      display: none;
+    }
+
+    .feedback-banner.correct {
+      background: var(--green-light);
+      color: var(--green-dark);
+      border: 2px solid var(--green-main);
+      display: block;
+    }
+
+    .feedback-banner.wrong {
+      background: var(--red-soft);
+      color: #8c2323;
+      border: 2px solid var(--red-main);
+      display: block;
+    }
+
+    /* Aktivitas 2: Drag and Drop / Tap to Match */
+    .dnd-source-pool {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: var(--green-light);
+      padding: 18px;
+      border-radius: var(--radius-md);
+      min-height: 90px;
+      border: 2px dashed var(--green-main);
+      margin-bottom: 22px;
+    }
+
+    .drag-card {
+      background: var(--white);
+      border: 3px solid var(--yellow-main);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: grab;
+      user-select: none;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+      transition: transform 0.15s, border-color 0.15s;
+    }
+
+    .drag-card:active {
+      cursor: grabbing;
+    }
+
+    .drag-card.selected {
+      border-color: var(--blue-main);
+      background: var(--blue-soft);
+      transform: scale(1.03);
+    }
+
+    .drop-zones {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 720px) {
+      .drop-zones {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .drop-zone {
+      background: var(--yellow-light);
+      border: 3px dashed var(--green-dark);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: background 0.2s;
+    }
+
+    .drop-zone.drag-over {
+      background: var(--green-soft);
+    }
+
+    .drop-zone-header {
+      background: var(--green-dark);
+      color: var(--white);
+      padding: 10px;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    .drop-zone .drag-card {
+      cursor: pointer;
+    }
+
+    .drop-zone .drag-card.is-right {
+      border-color: var(--green-main);
+      background: var(--green-light);
+    }
+
+    .drop-zone .drag-card.is-wrong {
+      border-color: var(--red-main);
+      background: var(--red-soft);
+    }
+
+    /* Kuis 10 Soal */
+    .quiz-progress-wrap {
+      background: var(--green-light);
+      border-radius: 50px;
+      height: 16px;
+      overflow: hidden;
+      margin: 14px 0 22px;
+      border: 2px solid var(--green-soft);
+    }
+
+    .quiz-progress-bar {
+      height: 100%;
+      background: linear-gradient(90deg, var(--green-main), var(--yellow-main));
+      width: 10%;
+      transition: width 0.3s ease;
+    }
+
+    .quiz-options {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .option-btn {
+      background: var(--white);
+      border: 3px solid var(--green-soft);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      text-align: left;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: all 0.2s;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--yellow-main);
+      background: var(--yellow-light);
+    }
+
+    .option-btn.correct {
+      background: var(--green-light);
+      border-color: var(--green-main);
+      color: var(--green-dark);
+    }
+
+    .option-btn.wrong {
+      background: var(--red-soft);
+      border-color: var(--red-main);
+      color: #8c2323;
+    }
+
+    .option-letter {
+      background: var(--yellow-soft);
+      color: var(--text-dark);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Halaman Hasil */
+    .result-box {
+      text-align: center;
+      padding: 16px;
+    }
+
+    .score-circle {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--yellow-main), var(--green-main));
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 18px auto;
+      box-shadow: var(--shadow);
+      border: 6px solid var(--white);
+    }
+
+    .score-number {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .pledge-card {
+      background: var(--green-light);
+      border: 3px solid var(--green-main);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin: 22px auto;
+      max-width: 650px;
+      text-align: left;
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 22px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigasi Utama -->
+  <header>
+    <div class="nav-container">
+      <div class="brand" onclick="showScreen('home')">
+        <span>🌙</span>
+        <span>Sahabat Akhlak MI</span>
+      </div>
+      <nav class="nav-links" aria-label="Menu Pembelajaran">
+        <button class="nav-btn active" data-target="home" onclick="showScreen('home')">🏠 Beranda</button>
+        <button class="nav-btn" data-target="materi" onclick="showScreen('materi')">📖 Materi</button>
+        <button class="nav-btn" data-target="cerita" onclick="showScreen('cerita')">🎨 Cerita</button>
+        <button class="nav-btn" data-target="pilah" onclick="showScreen('pilah')">⚖️ Pilah Sikap</button>
+        <button class="nav-btn" data-target="dnd" onclick="showScreen('dnd')">🧩 Cocokkan</button>
+        <button class="nav-btn" data-target="kuis" onclick="showScreen('kuis')">🏆 Kuis</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HALAMAN BERANDA -->
+    <section id="screen-home" class="screen active">
+      <div class="card">
+        <div class="hero-grid">
+          <div>
+            <span class="badge">📚 Akidah Akhlak • Kelas 4 MI</span>
+            <h1>Menghindari Perilaku Tercela</h1>
+            <p>
+              Assalamu'alaikum, teman-teman hebat! Yuk belajar bersama <strong>Sahabat Akhlak</strong>
+              mengenal sifat <strong>Serakah</strong>, <strong>Kikir</strong>, dan <strong>Kufur Nikmat</strong>
+              agar hati kita selalu tenang dan disayang Allah Swt.
+            </p>
+
+            <div class="goal-box">
+              <strong>🎯 Tujuan Belajar Hari Ini:</strong>
+              <ul>
+                <li>Menjelaskan arti sifat serakah, kikir, dan kufur nikmat dengan bahasa sederhana.</li>
+                <li>Mengenali contoh perilaku tersebut di rumah, sekolah, dan lingkungan.</li>
+                <li>Mengetahui akibat buruknya serta cara menghindarinya sesuai ajaran Islam.</li>
+              </ul>
+            </div>
+
+            <div class="action-row" style="justify-content: flex-start;">
+              <button class="btn btn-primary" onclick="showScreen('materi')">
+                🚀 Mulai Belajar
+              </button>
+              <button class="btn btn-yellow" onclick="showScreen('kuis')">
+                🏆 Langsung Kuis
+              </button>
+            </div>
+          </div>
+
+          <!-- Maskot Anak Muslim Ceria (SVG) -->
+          <div class="mascot-box">
+            <svg width="190" height="210" viewBox="0 0 200 220" role="img" aria-label="Maskot Sahabat Akhlak">
+              <!-- Latar Lingkaran -->
+              <circle cx="100" cy="110" r="88" fill="#ffffff" stroke="#2e9e66" stroke-width="4" />
+              <!-- Badan Baju Koko Hijau -->
+              <path d="M52 192 C55 152, 145 152, 148 192 Z" fill="#2e9e66" />
+              <path d="M92 155 L100 175 L108 155 Z" fill="#f4b400" />
+              <!-- Leher -->
+              <rect x="90" y="136" width="20" height="22" rx="8" fill="#fbd3b0" />
+              <!-- Telinga -->
+              <circle cx="58" cy="104" r="10" fill="#fbd3b0" />
+              <circle cx="142" cy="104" r="10" fill="#fbd3b0" />
+              <!-- Wajah -->
+              <circle cx="100" cy="102" r="42" fill="#fde0c3" />
+              <!-- Peci Putih & Kuning -->
+              <path d="M58 84 C60 46, 140 46, 142 84 Z" fill="#ffffff" stroke="#1b6b43" stroke-width="3" />
+              <rect x="58" y="76" width="84" height="10" rx="4" fill="#f4b400" />
+              <!-- Mata Ceria -->
+              <circle cx="85" cy="98" r="5" fill="#1f3328" />
+              <circle cx="115" cy="98" r="5" fill="#1f3328" />
+              <circle cx="87" cy="96" r="1.8" fill="#ffffff" />
+              <circle cx="117" cy="96" r="1.8" fill="#ffffff" />
+              <!-- Pipi Merona -->
+              <ellipse cx="75" cy="110" rx="7" ry="4" fill="#ffad99" opacity="0.7" />
+              <ellipse cx="125" cy="110" rx="7" ry="4" fill="#ffad99" opacity="0.7" />
+              <!-- Senyum Ramah -->
+              <path d="M86 114 Q100 128 114 114" fill="none" stroke="#1f3328" stroke-width="3.5" stroke-linecap="round" />
+              <!-- Tangan Melambai -->
+              <circle cx="156" cy="150" r="12" fill="#fde0c3" />
+              <text x="150" y="132" font-size="22">✨</text>
+            </svg>
+            <div class="speech-bubble">
+              "Halo! Aku <strong>Zaid</strong>, Sahabat Akhlakmu. Yuk klik <strong>Mulai Belajar</strong>!"
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BAGIAN MATERI (3 MENU) -->
+    <section id="screen-materi" class="screen">
+      <div class="card">
+        <span class="badge">📖 Langkah 1 • Pahami Materinya</span>
+        <h2>Mengenal 3 Perilaku Tercela</h2>
+        <p>Pilih salah satu tombol di bawah ini untuk membaca pengertian, contoh, akibat, dan cara menghindarinya:</p>
+
+        <div class="topic-tabs">
+          <button class="topic-tab active" id="tab-serakah" onclick="selectTopic('serakah')">
+            <span>🍰</span> <span>1. Serakah</span>
+          </button>
+          <button class="topic-tab" id="tab-kikir" onclick="selectTopic('kikir')">
+            <span>🔒</span> <span>2. Kikir</span>
+          </button>
+          <button class="topic-tab" id="tab-kufur" onclick="selectTopic('kufur')">
+            <span>🌧️</span> <span>3. Kufur Nikmat</span>
+          </button>
+        </div>
+
+        <div id="materi-content"></div>
+
+        <div class="action-row">
+          <button class="btn btn-yellow" onclick="showScreen('cerita')">
+            🎨 Lanjut ke Cerita Bergambar ➡️
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CERITA PENDEK BERGAMBAR & PERTANYAAN RENUNGAN -->
+    <section id="screen-cerita" class="screen">
+      <div class="card">
+        <span class="badge">🎨 Langkah 2 • Belajar dari Kisah</span>
+        <h2>Cerita Bergambar & Renungan Hati</h2>
+        <p>Bacalah tiga kisah singkat berikut, lalu tuliskan pendapatmu pada kotak renungan!</p>
+
+        <div id="stories-container"></div>
+
+        <div class="action-row">
+          <button class="btn btn-outline" onclick="showScreen('materi')">⬅️ Kembali ke Materi</button>
+          <button class="btn btn-primary" onclick="showScreen('pilah')">⚖️ Lanjut Latihan Pilah Sikap ➡️</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. AKTIVITAS: PERILAKU TERCELA ATAU TERPUJI? -->
+    <section id="screen-pilah" class="screen">
+      <div class="card">
+        <span class="badge">⚖️ Langkah 3 • Latihan Cepat</span>
+        <h2>Perilaku Tercela atau Terpuji?</h2>
+        <p>Baca situasi berikut dengan teliti, lalu pilih apakah tindakan itu termasuk <strong>Perilaku Terpuji</strong> atau <strong>Perilaku Tercela</strong>!</p>
+
+        <div id="classify-area">
+          <div style="display:flex; justify-content:space-between; font-weight:700; color:var(--green-dark);">
+            <span id="classify-counter">Soal 1 dari 6</span>
+            <span id="classify-score">Benar: 0</span>
+          </div>
+
+          <div class="classify-card">
+            <div class="classify-emoji" id="classify-emoji">🍪</div>
+            <div class="classify-text" id="classify-text">Memuat soal...</div>
+
+            <div class="classify-buttons">
+              <button class="btn btn-terpuji" id="btn-terpuji" onclick="answerClassify('terpuji')">
+                🌟 Perilaku Terpuji
+              </button>
+              <button class="btn btn-tercela" id="btn-tercela" onclick="answerClassify('tercela')">
+                🚫 Perilaku Tercela
+              </button>
+            </div>
+
+            <div class="feedback-banner" id="classify-feedback"></div>
+          </div>
+
+          <div class="action-row">
+            <button class="btn btn-yellow" id="classify-next-btn" style="display:none;" onclick="nextClassify()">
+              Soal Berikutnya ➡️
+            </button>
+            <button class="btn btn-primary" id="classify-done-btn" style="display:none;" onclick="showScreen('dnd')">
+              🧩 Lanjut ke Permainan Cocokkan ➡️
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AKTIVITAS DRAG AND DROP (DAN TAP UNTUK HP) -->
+    <section id="screen-dnd" class="screen">
+      <div class="card">
+        <span class="badge">🧩 Langkah 4 • Kelompokkan Situasi</span>
+        <h2>Cocokkan Contoh dengan Perilakunya</h2>
+        <p>
+          <strong>Cara bermain:</strong> Seret (<em>drag</em>) kartu situasi ke kotak yang tepat, atau <strong>klik kartu lalu klik kotak tujuannya</strong> (mudah di layar HP!).
+        </p>
+
+        <div class="dnd-source-pool" id="dnd-pool" ondragover="allowDrop(event)" ondrop="dropToZone(event, 'pool')"></div>
+
+        <div class="drop-zones">
+          <div class="drop-zone" id="zone-serakah" ondragover="allowDrop(event)" ondragleave="leaveDrop(event)" ondrop="dropToZone(event, 'serakah')" onclick="tapZone('serakah')">
+            <div class="drop-zone-header">🍰 SERAKAH</div>
+          </div>
+
+          <div class="drop-zone" id="zone-kikir" ondragover="allowDrop(event)" ondragleave="leaveDrop(event)" ondrop="dropToZone(event, 'kikir')" onclick="tapZone('kikir')">
+            <div class="drop-zone-header">🔒 KIKIR</div>
+          </div>
+
+          <div class="drop-zone" id="zone-kufur" ondragover="allowDrop(event)" ondragleave="leaveDrop(event)" ondrop="dropToZone(event, 'kufur')" onclick="tapZone('kufur')">
+            <div class="drop-zone-header">🌧️ KUFUR NIKMAT</div>
+          </div>
+        </div>
+
+        <div class="feedback-banner" id="dnd-feedback"></div>
+
+        <div class="action-row">
+          <button class="btn btn-outline" onclick="initDnD()">🔄 Ulangi Susunan</button>
+          <button class="btn btn-yellow" onclick="checkDnD()">✅ Periksa Jawaban</button>
+          <button class="btn btn-primary" onclick="showScreen('kuis')">🏆 Lanjut ke Kuis 10 Soal ➡️</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. KUIS 10 SOAL PILIHAN GANDA -->
+    <section id="screen-kuis" class="screen">
+      <div class="card">
+        <span class="badge">🏆 Langkah 5 • Uji Pemahamanmu</span>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+          <h2 style="margin-bottom:0;">Kuis Akidah Akhlak</h2>
+          <span id="quiz-step-label" style="font-weight:800; color:var(--green-dark);">Soal 1 dari 10</span>
+        </div>
+
+        <div class="quiz-progress-wrap">
+          <div class="quiz-progress-bar" id="quiz-progress"></div>
+        </div>
+
+        <div id="quiz-question-box">
+          <h3 id="quiz-question-text" style="font-size:1.25rem; line-height:1.45;">Pertanyaan...</h3>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="feedback-banner" id="quiz-feedback"></div>
+        </div>
+
+        <div class="action-row">
+          <button class="btn btn-primary" id="quiz-next-btn" style="display:none;" onclick="nextQuiz()">
+            Soal Berikutnya ➡️
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. HALAMAN HASIL -->
+    <section id="screen-hasil" class="screen">
+      <div class="card result-box">
+        <span class="badge">🎉 Selamat! Kamu Menyelesaikan Belajar</span>
+        <h2>Hasil Kuis Sahabat Akhlak</h2>
+
+        <div class="score-circle">
+          <span style="font-size:0.95rem; font-weight:700;">SKOR KAMU</span>
+          <span class="score-number" id="final-score">100</span>
+          <span style="font-size:0.9rem;" id="final-correct-count">10 / 10 Benar</span>
+        </div>
+
+        <h3 id="result-title" style="font-size:1.45rem; color:var(--green-dark);">Masya Allah, Luar Biasa!</h3>
+        <p id="result-message" style="max-width:650px; margin:10px auto;">
+          Kamu sudah memahami cara menghindari perilaku serakah, kikir, dan kufur nikmat.
+        </p>
+
+        <div class="pledge-card">
+          <h3>🌟 Janji Anak Shalih & Shalihah Hari Ini:</h3>
+          <ul style="padding-left:22px; margin-top:8px;">
+            <li>Aku mengambil makanan dan mainan secukupnya, tidak <strong>serakah</strong>.</li>
+            <li>Aku senang berbagi kepada teman dan sesama, tidak <strong>kikir</strong>.</li>
+            <li>Aku selalu mengucap <em>Alhamdulillah</em> atas segala pemberian Allah, tidak <strong>kufur nikmat</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="action-row">
+          <button class="btn btn-yellow" onclick="restartQuiz()">🔄 Ulangi Kuis</button>
+          <button class="btn btn-outline" onclick="showScreen('materi')">📖 Baca Materi Lagi</button>
+          <button class="btn btn-primary" onclick="showScreen('home')">🏠 Kembali ke Beranda</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    /* ==========================================================
+       DATA MATERI PEMBELAJARAN (3 PERILAKU TERCELA)
+       ========================================================== */
+    const MATERI_DATA = {
+      serakah: {
+        title: "1. Perilaku Serakah (Tamak)",
+        emoji: "🍰",
+        pengertian:
+          "Serakah artinya ingin memiliki sesuatu secara berlebihan dan tidak pernah merasa cukup. Orang yang serakah selalu menginginkan bagian paling banyak tanpa memikirkan hak orang lain.",
+        contoh: [
+          "<strong>Di Rumah:</strong> Mengambil kue atau lauk paling banyak di meja makan tanpa menyisakan untuk adik dan kakak.",
+          "<strong>Di Sekolah:</strong> Berebut mainan atau alat tulis kelas sendirian dan tidak mau bergantian dengan teman.",
+          "<strong>Di Lingkungan:</strong> Menyerobot antrean pembagian hadiah lomba supaya mendapat hadiah lebih dari satu."
+        ],
+        akibat: [
+          "Hati selalu gelisah karena tidak pernah merasa puas.",
+          "Dijauhi teman karena dianggap egois dan mementingkan diri sendiri.",
+          "Membuat orang lain kecewa dan dirugikan."
+        ],
+        hindari: [
+          "Membiasakan sifat <em>qana'ah</em> (merasa cukup dan rela dengan pemberian Allah).",
+          "Mengambil makanan, minuman, atau barang secukupnya saja.",
+          "Belajar bergantian dan mendahulukan kepentingan bersama."
+        ],
+        dalilArab: "وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا",
+        dalilArti:
+          "Artinya: \"Makan dan minumlah, tetapi jangan berlebihan.\" (QS. Al-A'raf: 31) — Pesan Akhlak: Ambil secukupnya agar berkah dan teman pun kebagian!"
+      },
+      kikir: {
+        title: "2. Perilaku Kikir (Bakhil)",
+        emoji: "🔒",
+        pengertian:
+          "Kikir artinya pelit atau sangat berat hati untuk berbagi harta, makanan, maupun bantuan kepada orang lain yang membutuhkan, padahal ia mampu membantunya.",
+        contoh: [
+          "<strong>Di Rumah:</strong> Tidak mau meminjamkan penghapus atau pensil warna kepada adik saat mengerjakan tugas.",
+          "<strong>Di Sekolah:</strong> Menyembunyikan bekal makanan agar tidak diminta teman, atau enggan berinfak Jumat meski punya uang saku lebih.",
+          "<strong>Di Lingkungan:</strong> Enggan membantu tetangga atau teman yang kesusahan padahal bisa menolong."
+        ],
+        akibat: [
+          "Tidak disukai Allah Swt. dan dijauhi oleh teman-teman.",
+          "Harta atau barang yang disimpan tidak membawa keberkahan.",
+          "Saat kita kesulitan nanti, orang lain pun enggan menolong kita."
+        ],
+        hindari: [
+          "Melatih diri bersedekah atau berinfak walau sedikit setiap hari.",
+          "Meyakini bahwa berbagi tidak akan mengurangi rezeki, justru Allah akan menggantinya.",
+          "Senang meminjamkan alat tulis atau berbagi bekal dengan teman."
+        ],
+        dalilArab: "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ",
+        dalilArti:
+          "Artinya: \"Sedekah itu tidak akan mengurangi harta.\" (HR. Muslim) — Pesan Akhlak: Tangan di atas (memberi) lebih mulia daripada tangan di bawah!"
+      },
+      kufur: {
+        title: "3. Perilaku Kufur Nikmat",
+        emoji: "🌧️",
+        pengertian:
+          "Kufur nikmat artinya tidak mau bersyukur atas karunia dan pemberian Allah Swt. Contohnya suka mengeluh, meremehkan nikmat yang ada, atau memakai nikmat untuk hal yang tidak baik.",
+        contoh: [
+          "<strong>Di Rumah:</strong> Mengeluh dan marah-marah karena masakan ibu tidak sesuai selera, lalu membuang makanan.",
+          "<strong>Di Sekolah:</strong> Mengeluh punya tas atau sepatu lama padahal masih bagus dan layak dipakai belajar.",
+          "<strong>Di Lingkungan:</strong> Menggunakan waktu luang dan tubuh yang sehat hanya untuk bermain gawai seharian hingga lupa salat."
+        ],
+        akibat: [
+          "Hati menjadi sempit, mudah marah, dan sulit merasa bahagia.",
+          "Allah Swt. dapat mencabut nikmat yang telah diberikan.",
+          "Mendapat dosa karena mengingkari kasih sayang Allah."
+        ],
+        hindari: [
+          "Selalu mengucapkan <em>Alhamdulillah</em> setiap bangun tidur, selesai makan, dan menerima kebaikan.",
+          "Melihat orang lain yang keadaannya lebih sederhana agar kita pandai bersyukur.",
+          "Menjaga kesehatan tubuh, buku, dan makanan dengan tidak menyia-nyiakannya."
+        ],
+        dalilArab: "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+        dalilArti:
+          "Artinya: \"Sesungguhnya jika kamu bersyukur, niscaya Aku akan menambah (nikmat) kepadamu.\" (QS. Ibrahim: 7) — Pesan Akhlak: Ucapkan Alhamdulillah setiap hari!"
+      }
+    };
+
+    function selectTopic(key) {
+      document.querySelectorAll(".topic-tab").forEach(btn => btn.classList.remove("active"));
+      document.getElementById("tab-" + key).classList.add("active");
+
+      const data = MATERI_DATA[key];
+      const container = document.getElementById("materi-content");
+      container.innerHTML = `
+        <div style="background:var(--yellow-light); padding:20px; border-radius:16px; border:2px solid var(--yellow-main);">
+          <h3>${data.emoji} ${data.title}</h3>
+          <p style="margin-bottom:0;"><strong>Pengertian:</strong> ${data.pengertian}</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-item">
+            <h3>📍 Contoh dalam Kehidupan</h3>
+            <ul>${data.contoh.map(item => `<li>${item}</li>`).join("")}</ul>
+          </div>
+
+          <div class="info-item warn">
+            <h3>⚠️ Akibat Buruknya</h3>
+            <ul>${data.akibat.map(item => `<li>${item}</li>`).join("")}</ul>
+          </div>
+
+          <div class="info-item good">
+            <h3>🛡️ Cara Menghindarinya</h3>
+            <ul>${data.hindari.map(item => `<li>${item}</li>`).join("")}</ul>
+          </div>
+        </div>
+
+        <div class="dalil-box">
+          <div class="arabic">${data.dalilArab}</div>
+          <p style="margin-bottom:0; font-size:1rem;">${data.dalilArti}</p>
+        </div>
+      `;
+    }
+
+    /* ==========================================================
+       DATA CERITA PENDEK BERGAMBAR & RENUNGAN
+       ========================================================== */
+    const STORIES_DATA = [
+      {
+        id: "story1",
+        tag: "Kisah 1 • Menghindari Serakah",
+        title: "Piring Kue milik Raka",
+        svg: `
+          <svg width="260" height="120" viewBox="0 0 260 120" role="img" aria-label="Ilustrasi piring kue dan dua anak">
+            <rect width="260" height="120" rx="14" fill="#e6f7ee"/>
+            <ellipse cx="130" cy="88" rx="70" ry="16" fill="#ffffff" stroke="#2e9e66" stroke-width="3"/>
+            <circle cx="105" cy="78" r="11" fill="#f4b400"/>
+            <circle cx="130" cy="75" r="11" fill="#e08e45"/>
+            <circle cx="155" cy="78" r="11" fill="#f4b400"/>
+            <text x="32" y="55" font-size="34">👦</text>
+            <text x="195" y="55" font-size="34">👧</text>
+            <text x="118" y="38" font-size="22">🍰🍰🍰</text>
+          </svg>
+        `,
+        text:
+          "Ibu membuat 6 potong kue bolu hangat untuk Raka dan adiknya, Nisa. Awalnya Raka ingin mengambil 5 potong sekaligus karena sangat suka kue itu. Namun Raka teringat pesan ustaz agar tidak serakah. Akhirnya Raka mengambil 3 potong dan memberikan 3 potong untuk Nisa. Mereka makan bersama dengan gembira.",
+        question: "Jika kamu menjadi Raka, bagaimana perasaanmu setelah berbagi kue sama rata dengan adikmu?",
+        hintFeedback: "Hebat! Berbagi sama rata membuat adik senang, hati terasa tenang, dan Allah pun sayang kepada anak yang tidak serakah."
+      },
+      {
+        id: "story2",
+        tag: "Kisah 2 • Menghindari Kikir",
+        title: "Pensil Warna Salma",
+        svg: `
+          <svg width="260" height="120" viewBox="0 0 260 120" role="img" aria-label="Ilustrasi pensil warna di meja kelas">
+            <rect width="260" height="120" rx="14" fill="#fff9e6"/>
+            <rect x="45" y="76" width="170" height="24" rx="6" fill="#c5ebd7"/>
+            <rect x="85" y="45" width="10" height="35" rx="3" fill="#d94848"/>
+            <rect x="102" y="40" width="10" height="40" rx="3" fill="#f4b400"/>
+            <rect x="119" y="43" width="10" height="37" rx="3" fill="#2e9e66"/>
+            <rect x="136" y="46" width="10" height="34" rx="3" fill="#2b7de9"/>
+            <text x="35" y="58" font-size="32">🧕</text>
+            <text x="190" y="58" font-size="32">👧</text>
+          </svg>
+        `,
+        text:
+          "Saat pelajaran menggambar di kelas 4, Dina lupa membawa pensil warna. Salma duduk di sebelahnya dan memiliki kotak pensil warna lengkap. Salma tidak bersikap kikir; ia segera mempersilakan Dina memakai pensil warnanya bersama-sama. Gambar mereka berdua pun selesai dengan indah.",
+        question: "Apa yang akan terjadi jika Salma bersikap kikir dan menolak meminjamkan pensil warnanya?",
+        hintFeedback: "Tepat sekali! Dina akan sedih dan kesulitan menyelesaikan tugasnya. Dengan berbagi, persahabatan menjadi erat dan penuh pahala."
+      },
+      {
+        id: "story3",
+        tag: "Kisah 3 • Menghindari Kufur Nikmat",
+        title: "Sepatu Baru atau Sepatu Bersih?",
+        svg: `
+          <svg width="260" height="120" viewBox="0 0 260 120" role="img" aria-label="Ilustrasi sepatu sekolah bersih dan ucapan syukur">
+            <rect width="260" height="120" rx="14" fill="#e6f7ee"/>
+            <rect x="70" y="65" width="52" height="24" rx="10" fill="#1f3328"/>
+            <rect x="138" y="65" width="52" height="24" rx="10" fill="#1f3328"/>
+            <rect x="70" y="83" width="52" height="7" rx="3" fill="#ffffff"/>
+            <rect x="138" y="83" width="52" height="7" rx="3" fill="#ffffff"/>
+            <text x="108" y="44" font-size="26">✨🤲✨</text>
+          </svg>
+        `,
+        text:
+          "Farhan sempat murung karena ingin dibelikan sepatu baru, padahal sepatunya masih kuat. Ayah mengajak Farhan melihat anak-anak di desa sebelah yang berjalan jauh ke sekolah dengan sandal sederhana. Farhan sadar lalu mengucapkan Alhamdulillah, mencuci sepatunya hingga bersih, dan merawatnya dengan baik.",
+        question: "Sebutkan dua nikmat Allah yang kamu rasakan hari ini dan patut kamu syukuri!",
+        hintFeedback: "Alhamdulillah! Nikmat kesehatan, keluarga yang menyayangi, makanan, dan kesempatan bersekolah adalah anugerah besar dari Allah Swt."
+      }
+    ];
+
+    function renderStories() {
+      const container = document.getElementById("stories-container");
+      container.innerHTML = STORIES_DATA.map((st, idx) => `
+        <div class="story-panel">
+          <span class="badge">${st.tag}</span>
+          <h3>${st.title}</h3>
+          <div class="story-illustration">${st.svg}</div>
+          <p>${st.text}</p>
+          <div class="reflection-box">
+            <strong>💭 Pertanyaan Renungan ${idx + 1}:</strong>
+            <p style="margin:6px 0 0;">${st.question}</p>
+            <textarea id="ref-input-${st.id}" placeholder="Tulis jawaban renunganmu di sini ya..."></textarea>
+            <div style="margin-top:10px;">
+              <button class="btn btn-primary" style="padding:10px 20px; font-size:0.98rem;" onclick="submitReflection('${st.id}')">
+                💌 Simpan Renunganku
+              </button>
+            </div>
+            <div class="reflection-feedback" id="ref-fb-${st.id}">${st.hintFeedback}</div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function submitReflection(id) {
+      const val = document.getElementById("ref-input-" + id).value.trim();
+      const fb = document.getElementById("ref-fb-" + id);
+      if (!val) {
+        fb.style.display = "block";
+        fb.textContent = "Yuk tulis dulu pendapat singkatmu di kotak di atas ya, Sahabat Akhlak! 😊";
+        return;
+      }
+      const story = STORIES_DATA.find(s => s.id === id);
+      fb.style.display = "block";
+      fb.textContent = "Terima kasih sudah merenung! " + story.hintFeedback;
+    }
+
+    /* ==========================================================
+       AKTIVITAS 1: PERILAKU TERCELA ATAU TERPUJI?
+       ========================================================== */
+    const CLASSIFY_ITEMS = [
+      {
+        emoji: "🍱",
+        text: "Alya menyisihkan sebagian uang jajannya untuk dimasukkan ke kotak infak masjid sekolah.",
+        answer: "terpuji",
+        explain: "Benar! Berinfak adalah perilaku terpuji (dermawan) dan kebalikan dari sifat kikir."
+      },
+      {
+        emoji: "🍰",
+        text: "Budi mengambil semua permen di toples ruang tamu sehingga adiknya tidak kebagian sama sekali.",
+        answer: "tercela",
+        explain: "Tepat! Mengambil secara berlebihan tanpa memikirkan orang lain adalah sifat serakah (perilaku tercela)."
+      },
+      {
+        emoji: "🍲",
+        text: "Nadia marah-marah dan membuang nasi karena lauk sarapan hari ini bukan ayam goreng kesukaannya.",
+        answer: "tercela",
+        explain: "Betul! Mengeluh dan menyia-nyiakan makanan termasuk kufur nikmat (perilaku tercela)."
+      },
+      {
+        emoji: "✏️",
+        text: "Hafiz meminjamkan rautan pensil kepada teman sebangkunya yang lupa membawa alat tulis.",
+        answer: "terpuji",
+        explain: "Bagus sekali! Suka menolong dan meminjamkan barang adalah perilaku terpuji."
+      },
+      {
+        emoji: "🤲",
+        text: "Siti mengucapkan Alhamdulillah setelah selesai makan meski lauknya hanya tempe dan sayur.",
+        answer: "terpuji",
+        explain: "Masya Allah! Mensyukuri makanan yang ada adalah tanda anak yang pandai bersyukur (terpuji)."
+      },
+      {
+        emoji: "🙈",
+        text: "Rendi menyembunyikan bola miliknya di tas agar teman-temannya tidak ikut bermain saat istirahat.",
+        answer: "tercela",
+        explain: "Benar! Enggan berbagi mainan dengan teman termasuk sifat kikir (perilaku tercela)."
+      }
+    ];
+
+    let classifyIndex = 0;
+    let classifyScore = 0;
+
+    function loadClassify() {
+      const item = CLASSIFY_ITEMS[classifyIndex];
+      document.getElementById("classify-counter").textContent = `Soal ${classifyIndex + 1} dari ${CLASSIFY_ITEMS.length}`;
+      document.getElementById("classify-score").textContent = `Benar: ${classifyScore}`;
+      document.getElementById("classify-emoji").textContent = item.emoji;
+      document.getElementById("classify-text").textContent = item.text;
+
+      const fb = document.getElementById("classify-feedback");
+      fb.className = "feedback-banner";
+      fb.textContent = "";
+
+      document.getElementById("btn-terpuji").disabled = false;
+      document.getElementById("btn-tercela").disabled = false;
+      document.getElementById("classify-next-btn").style.display = "none";
+      document.getElementById("classify-done-btn").style.display = "none";
+    }
+
+    function answerClassify(choice) {
+      const item = CLASSIFY_ITEMS[classifyIndex];
+      const fb = document.getElementById("classify-feedback");
+      document.getElementById("btn-terpuji").disabled = true;
+      document.getElementById("btn-tercela").disabled = true;
+
+      if (choice === item.answer) {
+        classifyScore++;
+        document.getElementById("classify-score").textContent = `Benar: ${classifyScore}`;
+        fb.className = "feedback-banner correct";
+        fb.textContent = "🎉 " + item.explain;
+      } else {
+        fb.className = "feedback-banner wrong";
+        fb.textContent = "💡 Kurang tepat. " + item.explain;
+      }
+
+      if (classifyIndex < CLASSIFY_ITEMS.length - 1) {
+        document.getElementById("classify-next-btn").style.display = "inline-flex";
+      } else {
+        document.getElementById("classify-done-btn").style.display = "inline-flex";
+      }
+    }
+
+    function nextClassify() {
+      classifyIndex++;
+      loadClassify();
+    }
+
+    /* ==========================================================
+       AKTIVITAS 2: DRAG AND DROP (DENGAN DUKUNGAN TAP HP)
+       ========================================================== */
+    const DND_ITEMS = [
+      { id: "d1", text: "🍩 Mengambil 4 donat sekaligus padahal jatah tiap anak hanya 1.", cat: "serakah" },
+      { id: "d2", text: "💰 Punya banyak uang saku tetapi tidak pernah mau berinfak.", cat: "kikir" },
+      { id: "d3", text: "😤 Mengeluh terus karena mendapat hadiah buku tulis, bukan mainan.", cat: "kufur" },
+      { id: "d4", text: "🎮 Menguasai komputer sekolah sendirian dan tidak mau bergantian.", cat: "serakah" },
+      { id: "d5", text: "📚 Menolak meminjamkan buku catatan kepada teman yang sakit.", cat: "kikir" },
+      { id: "d6", text: "🗑️ Mencoret-coret buku pelajaran baru hingga rusak dan sobek.", cat: "kufur" }
+    ];
+
+    let selectedCardId = null;
+
+    function initDnD() {
+      selectedCardId = null;
+      const pool = document.getElementById("dnd-pool");
+      pool.innerHTML = "";
+      ["serakah", "kikir", "kufur"].forEach(cat => {
+        const zone = document.getElementById("zone-" + cat);
+        zone.querySelectorAll(".drag-card").forEach(el => el.remove());
+      });
+
+      const fb = document.getElementById("dnd-feedback");
+      fb.className = "feedback-banner";
+      fb.textContent = "";
+
+      const shuffled = [...DND_ITEMS].sort(() => Math.random() - 0.5);
+      shuffled.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "drag-card";
+        card.id = item.id;
+        card.draggable = true;
+        card.dataset.cat = item.cat;
+        card.textContent = item.text;
+
+        card.addEventListener("dragstart", e => {
+          e.dataTransfer.setData("text/plain", item.id);
+        });
+
+        card.addEventListener("click", e => {
+          e.stopPropagation();
+          selectDragCard(item.id);
+        });
+
+        pool.appendChild(card);
+      });
+    }
+
+    function selectDragCard(id) {
+      document.querySelectorAll(".drag-card").forEach(c => c.classList.remove("selected"));
+      if (selectedCardId === id) {
+        selectedCardId = null;
+      } else {
+        selectedCardId = id;
+        document.getElementById(id).classList.add("selected");
+      }
+    }
+
+    function allowDrop(e) {
+      e.preventDefault();
+      if (e.currentTarget.classList.contains("drop-zone")) {
+        e.currentTarget.classList.add("drag-over");
+      }
+    }
+
+    function leaveDrop(e) {
+      e.currentTarget.classList.remove("drag-over");
+    }
+
+    function dropToZone(e, targetCat) {
+      e.preventDefault();
+      e.currentTarget.classList.remove("drag-over");
+      const id = e.dataTransfer.getData("text/plain");
+      if (id) moveCard(id, targetCat);
+    }
+
+    function tapZone(targetCat) {
+      if (selectedCardId) {
+        moveCard(selectedCardId, targetCat);
+        selectedCardId = null;
+      }
+    }
+
+    function moveCard(cardId, targetCat) {
+      const card = document.getElementById(cardId);
+      if (!card) return;
+      card.classList.remove("selected", "is-right", "is-wrong");
+      if (targetCat === "pool") {
+        document.getElementById("dnd-pool").appendChild(card);
+      } else {
+        document.getElementById("zone-" + targetCat).appendChild(card);
+      }
+    }
+
+    function checkDnD() {
+      const poolCards = document.getElementById("dnd-pool").querySelectorAll(".drag-card");
+      const fb = document.getElementById("dnd-feedback");
+
+      if (poolCards.length > 0) {
+        fb.className = "feedback-banner wrong";
+        fb.textContent = `Masih ada ${poolCards.length} kartu di atas yang belum dimasukkan ke kotak perilaku ya!`;
+        return;
+      }
+
+      let correct = 0;
+      DND_ITEMS.forEach(item => {
+        const card = document.getElementById(item.id);
+        const parentId = card.parentElement.id;
+        if (parentId === "zone-" + item.cat) {
+          card.classList.add("is-right");
+          card.classList.remove("is-wrong");
+          correct++;
+        } else {
+          card.classList.add("is-wrong");
+          card.classList.remove("is-right");
+        }
+      });
+
+      if (correct === DND_ITEMS.length) {
+        fb.className = "feedback-banner correct";
+        fb.textContent = "🌟 Hebat! Semua 6 situasi sudah cocok dengan kelompok perilaku tercelanya!";
+      } else {
+        fb.className = "feedback-banner wrong";
+        fb.textContent = `Kamu mencocokkan ${correct} dari ${DND_ITEMS.length} kartu dengan tepat. Kartu berwarna merah muda bisa dipindahkan lagi ya!`;
+      }
+    }
+
+    /* ==========================================================
+       KUIS 10 SOAL PILIHAN GANDA
+       ========================================================== */
+    const QUIZ_QUESTIONS = [
+      {
+        q: "1. Perilaku ingin memiliki sesuatu secara berlebihan dan tidak pernah merasa cukup disebut ....",
+        options: ["Kikir", "Serakah", "Amanah", "Qana'ah"],
+        answer: 1,
+        explain: "Serakah (tamak) adalah sifat selalu ingin memiliki lebih banyak dan tidak pernah merasa cukup."
+      },
+      {
+        q: "2. Lawan kata dari perilaku kikir adalah ....",
+        options: ["Dermawan", "Sombong", "Pemarah", "Penakut"],
+        answer: 0,
+        explain: "Lawan sifat kikir (pelit) adalah dermawan, yaitu senang berbagi dan memberi kepada sesama."
+      },
+      {
+        q: "3. Ketika ibu memasak sayur sederhana di rumah, sikap anak yang menghindari kufur nikmat adalah ....",
+        options: [
+          "Menolak makan dan marah-marah",
+          "Mengeluh kepada teman di sekolah",
+          "Mengucap Alhamdulillah dan memakannya dengan senang",
+          "Membuang sayur ke tempat sampah"
+        ],
+        answer: 2,
+        explain: "Mengucap Alhamdulillah dan menikmati makanan yang ada adalah cara mensyukuri nikmat Allah."
+      },
+      {
+        q: "4. Berikut ini yang merupakan contoh perilaku serakah di sekolah adalah ....",
+        options: [
+          "Membagi kue bekal bersama teman sebangku",
+          "Mengambil jatah susu gratis kelas sebanyak 3 kotak untuk diri sendiri",
+          "Merapikan buku perpustakaan setelah dibaca",
+          "Mengantre dengan tertib saat membeli jajan"
+        ],
+        answer: 1,
+        explain: "Mengambil jatah melebihi haknya sehingga teman lain tidak kebagian adalah perilaku serakah."
+      },
+      {
+        q: "5. Akibat buruk dari perilaku kikir dalam pergaulan sehari-hari adalah ....",
+        options: [
+          "Memiliki banyak sahabat sejati",
+          "Dijauhi teman dan harta tidak berkah",
+          "Selalu didoakan kebaikan oleh orang lain",
+          "Hati menjadi sangat tenang"
+        ],
+        answer: 1,
+        explain: "Orang yang kikir tidak disukai teman dan hartanya tidak membawa keberkahan."
+      },
+      {
+        q: "6. Dalam Surah Ibrahim ayat 7, Allah Swt. berjanji akan menambah nikmat kepada hamba-Nya yang mau ....",
+        options: ["Mengeluh", "Bersyukur", "Berlebihan", "Bakhil"],
+        answer: 1,
+        explain: "Allah Swt. berjanji: 'Jika kamu bersyukur, niscaya Aku akan menambah nikmat kepadamu.'"
+      },
+      {
+        q: "7. Cara terbaik untuk menghindari sifat serakah adalah membiasakan sifat qana'ah, yang artinya ....",
+        options: [
+          "Merasa cukup dan rela atas pemberian Allah Swt.",
+          "Menyimpan semua uang di bawah bantal",
+          "Meminta mainan baru setiap pekan",
+          "Tidak mau bekerja sama dengan teman"
+        ],
+        answer: 0,
+        explain: "Qana'ah adalah merasa cukup dan ridha terhadap rezeki yang diberikan Allah Swt."
+      },
+      {
+        q: "8. Faris memiliki banyak pensil, tetapi saat teman sebangkunya kehabisan tinta pulpen, Faris enggan meminjami. Sikap Faris termasuk ....",
+        options: ["Kufur nikmat", "Kikir", "Jujur", "Tawaduk"],
+        answer: 1,
+        explain: "Enggan meminjamkan barang atau membantu orang lain padahal mampu adalah perilaku kikir."
+      },
+      {
+        q: "9. Menggunakan tubuh yang sehat dan waktu luang hanya untuk bermain gim hingga meninggalkan salat termasuk perilaku ....",
+        options: ["Kufur nikmat", "Syukur nikmat", "Dermawan", "Disiplin"],
+        answer: 0,
+        explain: "Menggunakan nikmat sehat dan waktu untuk melalaikan perintah Allah adalah bentuk kufur nikmat."
+      },
+      {
+        q: "10. Hadis Nabi Muhammad saw. menjelaskan bahwa bersedekah tidak akan .... harta kita.",
+        options: ["Menambah", "Mengurangi", "Membersihkan", "Memberkahi"],
+        answer: 1,
+        explain: "Rasulullah saw. bersabda bahwa sedekah tidak akan mengurangi harta, justru Allah akan melipatgandakannya."
+      }
+    ];
+
+    let quizIndex = 0;
+    let quizScore = 0;
+
+    function loadQuiz() {
+      const qData = QUIZ_QUESTIONS[quizIndex];
+      document.getElementById("quiz-step-label").textContent = `Soal ${quizIndex + 1} dari ${QUIZ_QUESTIONS.length}`;
+      document.getElementById("quiz-progress").style.width = `${((quizIndex + 1) / QUIZ_QUESTIONS.length) * 100}%`;
+      document.getElementById("quiz-question-text").textContent = qData.q;
+
+      const fb = document.getElementById("quiz-feedback");
+      fb.className = "feedback-banner";
+      fb.textContent = "";
+      document.getElementById("quiz-next-btn").style.display = "none";
+
+      const letters = ["A", "B", "C", "D"];
+      const optionsBox = document.getElementById("quiz-options");
+      optionsBox.innerHTML = qData.options.map((opt, idx) => `
+        <button class="option-btn" id="opt-${idx}" onclick="selectQuizOption(${idx})">
+          <span class="option-letter">${letters[idx]}</span>
+          <span>${opt}</span>
+        </button>
+      `).join("");
+    }
+
+    function selectQuizOption(chosenIdx) {
+      const qData = QUIZ_QUESTIONS[quizIndex];
+      const buttons = document.querySelectorAll(".option-btn");
+      buttons.forEach(btn => btn.disabled = true);
+
+      const fb = document.getElementById("quiz-feedback");
+      if (chosenIdx === qData.answer) {
+        quizScore++;
+        document.getElementById("opt-" + chosenIdx).classList.add("correct");
+        fb.className = "feedback-banner correct";
+        fb.textContent = "✅ Benar! " + qData.explain;
+      } else {
+        document.getElementById("opt-" + chosenIdx).classList.add("wrong");
+        document.getElementById("opt-" + qData.answer).classList.add("correct");
+        fb.className = "feedback-banner wrong";
+        fb.textContent = "💡 Jawaban yang tepat adalah " + ["A", "B", "C", "D"][qData.answer] + ". " + qData.explain;
+      }
+
+      const nextBtn = document.getElementById("quiz-next-btn");
+      nextBtn.style.display = "inline-flex";
+      nextBtn.textContent = quizIndex < QUIZ_QUESTIONS.length - 1 ? "Soal Berikutnya ➡️" : "🎉 Lihat Hasil Belajar";
+    }
+
+    function nextQuiz() {
+      if (quizIndex < QUIZ_QUESTIONS.length - 1) {
+        quizIndex++;
+        loadQuiz();
+      } else {
+        showResultScreen();
+      }
+    }
+
+    function showResultScreen() {
+      const finalPoints = quizScore * 10;
+      document.getElementById("final-score").textContent = finalPoints;
+      document.getElementById("final-correct-count").textContent = `${quizScore} / ${QUIZ_QUESTIONS.length} Benar`;
+
+      const titleEl = document.getElementById("result-title");
+      const msgEl = document.getElementById("result-message");
+
+      if (finalPoints >= 80) {
+        titleEl.textContent = "Masya Allah, Hebat Sekali! 🌟";
+        msgEl.textContent =
+          "Pemahamanmu tentang cara menghindari sifat serakah, kikir, dan kufur nikmat sangat luar biasa. Terus praktikkan akhlak mulia ini di rumah dan di sekolah ya!";
+      } else if (finalPoints >= 60) {
+        titleEl.textContent = "Bagus Sekali, Terus Semangat! 😊";
+        msgEl.textContent =
+          "Kamu sudah memahami sebagian besar materi perilaku tercela. Yuk baca kembali bagian materi sebentar agar pemahamanmu semakin sempurna!";
+      } else {
+        titleEl.textContent = "Jangan Menyerah, Ayo Belajar Lagi! 💪";
+        msgEl.textContent =
+          "Belajar membutuhkan latihan. Sahabat Akhlak mengajakmu membaca ulang materi Serakah, Kikir, dan Kufur Nikmat lalu mencoba kuis ini sekali lagi!";
+      }
+
+      showScreen("hasil");
+    }
+
+    function restartQuiz() {
+      quizIndex = 0;
+      quizScore = 0;
+      loadQuiz();
+      showScreen("kuis");
+    }
+
+    /* ==========================================================
+       NAVIGASI ANTAR HALAMAN
+       ========================================================== */
+    function showScreen(screenName) {
+      document.querySelectorAll(".screen").forEach(sec => sec.classList.remove("active"));
+      const target = document.getElementById("screen-" + screenName);
+      if (target) target.classList.add("active");
+
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.target === screenName);
+      });
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    /* Inisialisasi Awal saat Halaman Dibuka */
+    window.addEventListener("DOMContentLoaded", () => {
+      selectTopic("serakah");
+      renderStories();
+      loadClassify();
+      initDnD();
+      loadQuiz();
+    });
+  </script>
+</body>
+</html>
